@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="AnimalsRequire.AnimalsClass2">
+      <methods>
+       <include name="dg"></include>
+       <include name="cml"></include>
+       <include name="rt"></include>
+        </methods>
+        </class>
+      <class name="AnimalsRequire.AnimalsClass3">
+            <methods>
+       <include name="shp"></include>
+      
+        </methods>
+        </class>  
+            <class name="AnimalsRequire.AnimalsClass4">
+            <methods>
+       <include name="hb"></include>
+       <include name="sl"></include>
+       <include name="ol"></include>
+        </methods>
+        </class>
+      
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
